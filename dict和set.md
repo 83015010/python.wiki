@@ -1,4 +1,4 @@
-# 字典 dict
+# 一、字典 dict
 
 ## 初始化
 mymap = {'key1':value1,'key2':value2 ...}
@@ -29,7 +29,7 @@ dict内部存放的顺序和key放入的顺序是没有关系的。
 所以，dict是用空间来换取时间的一种方法。
 
 
-# set
+# 二、set
 ## 定义
 s =set([1,2,3])
 ### 1 set只有key ，没有value 
